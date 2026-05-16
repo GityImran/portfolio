@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-kanit: var(--font-kanit);
+}
+
+@layer utilities {
+  .font-kanit {
+    font-family: var(--font-kanit);
+  }
+}
+
+@layer components {
+  .hero-heading {
+    background: linear-gradient(180deg, #FFFFFF 0%, #818CF8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
